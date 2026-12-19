@@ -1,102 +1,6 @@
 {
   "__daily_log__": [
     {
-      "ts": "2026-12-16T16:52:30.352839+00:00",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "source": "SEC (press)",
-      "area": "Global Regulator / Security Risk",
-      "priority": "High",
-      "alert_type": "SECURITY WARNING"
-    },
-    {
-      "ts": "2026-12-16T16:52:36.625699+00:00",
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "source": "SEC (press)",
-      "area": "Tax Planning / Global Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:52:42.116080+00:00",
-      "title": "Bank Indonesia Naikkan Suku Bunga 25 Bps Menjadi 6,25%, Rupiah Jadi Fokus Utama - Vibiznews.com",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:52:47.517931+00:00",
-      "title": "DJP Sumut II: Konsultan Pajak Jadi Jembatan Regulator dan Wajib Pajak di Era Coretax - Ikatan Konsultan Pajak Indonesia",
-      "source": "GN DJP/Pajak",
-      "area": "Tax Planning / Indonesia Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:52:53.646751+00:00",
-      "title": "Fake HSBC bank stablecoins hit the market showcasing dangerous new crypto scam wave - CryptoSlate",
-      "source": "GN Security",
-      "area": "Crypto & Digital / Security Risk",
-      "priority": "High",
-      "alert_type": "CRYPTO / RWA"
-    },
-    {
-      "ts": "2026-12-16T16:52:59.081159+00:00",
-      "title": "Bank Indonesia Ungkap Alasan Naikkan Suku Bunga Acuan Jadi 6,25% - kumparan.com - Kumparan.com",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:04.513803+00:00",
-      "title": "Bank Indonesia Naikkan Suku Bunga Acuan 25 Bps, Begini Prospek Rupiah - kontan.co.id",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:09.933780+00:00",
-      "title": "6,25%: Bank Indonesia secara Mengejutkan Menaikkan Suku Bunga sebesar 25 Basis Poin - www.fxstreet-id.com",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:15.534946+00:00",
-      "title": "Alasan Bank Indonesia Naikkan Suku Bunga Jadi 6,25% - Liputan6.com",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:21.152651+00:00",
-      "title": "Bank Indonesia Naikkan Suku Bunga Acuan Jadi 6,25 Persen - cwibc.co.id",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:26.735416+00:00",
-      "title": "DJP Bawa Kasus Pidana Pajak Perusahaan BBM ke Kejaksaan - Ikatan Konsultan Pajak Indonesia",
-      "source": "GN DJP/Pajak",
-      "area": "Tax Planning / Indonesia Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-16T16:53:32.679467+00:00",
-      "title": "Marketplace Merah Putih Disiapkan, DJP Pastikan Kewajiban Pajak Tetap Berlaku - TradingView",
-      "source": "GN DJP/Pajak",
-      "area": "Tax Planning / Indonesia Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
       "ts": "2026-12-16T23:51:49.291043+00:00",
       "title": "Victims of $560 Million Ponzi Scheme Sue JPMorgan Chase and Kingsview Wealth Management - www.thewealthadvisor.com",
       "source": "GN Wealth Mgmt",
@@ -1055,6 +959,46 @@
       "area": "Global Regulator",
       "priority": "Medium",
       "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-19T20:59:55.109050+00:00",
+      "title": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock - The Globe and Mail",
+      "source": "GN Family Office",
+      "area": "Family Office / Wealth Management",
+      "priority": "High",
+      "alert_type": "FAMILY OFFICE INSIGHT"
+    },
+    {
+      "ts": "2026-12-19T21:00:00.860086+00:00",
+      "title": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock - Yahoo Finance",
+      "source": "GN Family Office",
+      "area": "Family Office / Wealth Management",
+      "priority": "High",
+      "alert_type": "FAMILY OFFICE INSIGHT"
+    },
+    {
+      "ts": "2026-12-19T21:00:06.623671+00:00",
+      "title": "SEC Kills 21-Year-Old Stock Rule, Opening Door for Tokenized Shares - Bitcoin News",
+      "source": "GN Crypto Reg",
+      "area": "Crypto & Digital / Global Regulator",
+      "priority": "High",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-19T21:00:12.296452+00:00",
+      "title": "Mulai 2027, DJP Gunakan Data Rekening Keuangan untuk Cocokkan SPT Wajib Pajak - Ikatan Konsultan Pajak Indonesia",
+      "source": "GN DJP/Pajak",
+      "area": "Tax Planning / Indonesia Regulator",
+      "priority": "High",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-19T21:00:17.805459+00:00",
+      "title": "Mengapa Suku Bunga BI Naik, tetapi Rupiah Masih Melemah? - Kompas.id",
+      "source": "GN Bank Indonesia",
+      "area": "Macro",
+      "priority": "Medium",
+      "alert_type": "MACRO ALERT"
     }
   ],
   "news::https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026": "2026-12-12T21:48:35.485517+00:00",
@@ -1946,5 +1890,10 @@
   "news::https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmhibEFyVW0tdmRLQnlLV3pqZy1LQkJBYUhfNWQ4VFRhUWZXa1BBQVBSNk1OOUJtWHNsSGhPb0l3TUFmWmpPNDdlWmxnakFURV9hLXJ1bnJaOC1QSVJMNXpTeG9oV0c4U3RCU0dpd2QtREpIWG41OUNpLWRnTzZzRk1ILWZSV2s1V2txTjhfS3hEMDVHSHQ1ZU5aT3FEelBBR1VOWXpraTVYSGI0?oc=5": "2026-12-19T16:45:19.684082+00:00",
   "news::https://news.google.com/rss/articles/CBMiygFBVV95cUxOa09QVHpQUlloMk9uTHFvenFWRTlEZTVkZXpvajRycC1obUg5aV9BQmxLMzZnclNhLTVhMGxYUjFqMXZkZUgxbURvbThvOFl5RTRUT01EU1d3NkFCZkNPQ1VQOGNKbWN0c1FYTm1fWGFGa1Zpd3lkQ2wwMFA4NHRYNkN1Zk96WjJuRGt2Mlp3OFRmU3hZOV9kejBJemtydjZzX1VFRGlpM2YyRU05TGc5RFBhRmFreHRnaXBvYWdfU252YWJ6RW1aM3h3?oc=5": "2026-12-19T16:45:25.455108+00:00",
   "news::https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": "2026-12-19T16:45:35.427767+00:00",
-  "news::https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee": "2026-12-19T16:45:40.727949+00:00"
+  "news::https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee": "2026-12-19T16:45:40.727949+00:00",
+  "news::https://news.google.com/rss/articles/CBMipwJBVV95cUxPYVdrNXJEdWlrcFBlaG16MEl0cXFMT2t4dmlYWjhmTzExTTR0MjhBSlV5Ukg5a3lfQWk4dHk3X1hRM0E3R3lNd3E2SmdfOS1qNnNYV2ZLRXpQemlQanlLd195Vjh3dVhYVFFoNHpWVFp1RUtEb0lDbGxaNE5uSDhwVWlVQ0VWQ0xkQ3VGNmVUZGsyV3VYbHVEVS1zTzZocElvMERoY1RnWlBpTFg5R1ZmV0h4d3o0YnlMQ2NScWtjcF9HMmFhWFF6eE1OVVJnVl85bHI3eFZTUUlDMzJ5aHZodUVOZHNoSkRIcVdEZ2hHSG0wSDNlS21ZRGR4U2M1UktteE0yMFkyMloweDVDRnZQa2pmTVNDdmVYRU9aQVo4MVg5VGs3TGpv?oc=5": "2026-12-19T20:59:55.109031+00:00",
+  "news::https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkFGS1JldXhFNDdjUVhwZXk3ZzdnSHB4cFhzZDdZZ1JSRll5LU4yRFJTclBFVTVROHNrR1F2eENQUERhMXJhWk1tQVdNRGNyN0FsWEI3eWhOSDJOQVlYeWpHNVN5NVFlZHhRTzBONF80eFkwWF91QTRGSnc2SnVxalEtQzRZQm40MTloR1hnV3dTUExzSE1EMTJpV01RcF9Q?oc=5": "2026-12-19T21:00:00.860062+00:00",
+  "news::https://news.google.com/rss/articles/CBMiowFBVV95cUxNMktsVmVyemJDWktLN0JOaHIyeF9WZUpmbXpQM0RmT3FmVl9CSE9ndFM3T01fRXVRNG5iYXdIN0drbUgtRXdUYXJiOXJmcTEzeHFWcnZkNktBd2hsY1JjUDF2ckhVNkM4RkZiRElXcjZfWkRrMm9nX19vbXQ4aWoyM1pHbG5pOHZzZmpPYm03T3lmSHhKZVgwQUItaHZVN0VSOFVz?oc=5": "2026-12-19T21:00:06.623650+00:00",
+  "news::https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW8zNGdCbXNyMEM3VVRnS0VJLWVrUUlfOEhFTDh4Ml9OMXNVQjlXcmgzMlZLOUx2N1VxcWViYlh4Qmg1RzFrWm0zQ2YzbjlvLU9GYTZoa3NuVkRDRUlaMkZEYlZidEtJUWI1eWk1TUlmTFdzNnljdVY0ODAtXzQxQkIxV3doR05VY0VtUFU2WTduRGs0NDJocXA1TWpJWm5SUzF2a01Zbw?oc=5": "2026-12-19T21:00:12.296430+00:00",
+  "news::https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGtKQ1A1ajVud093VldDSFhoNDV6UnFNOUVuS1pOMi1LQldodlFSamZUcGtZb3pBUWJiZHdFbm40SThwMFU5T3NkS1pETS0xb2cyaEs4WkxWNVg2bzZzbG5RMVRhWFNaZU1IZnlxQnliU0FudGxRRk02ZWlzQzRIY0NjcHF4S0RkelZlTmxNYTZKU3lYY21CcG9sVjBrdDVzQldrRXU1YktSN0I3aWc?oc=5": "2026-12-19T21:00:17.805436+00:00"
 }
