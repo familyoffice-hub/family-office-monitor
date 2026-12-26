@@ -1,102 +1,6 @@
 {
   "__daily_log__": [
     {
-      "ts": "2026-12-22T22:50:41.411757+00:00",
-      "title": "North Korea Steals USD 6.36 Billion From Binance in the Largest Hack in History - TRM Labs",
-      "source": "GN Security",
-      "area": "Security Risk",
-      "priority": "High",
-      "alert_type": "SECURITY WARNING"
-    },
-    {
-      "ts": "2026-12-22T22:50:46.865544+00:00",
-      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "source": "CNBC Markets",
-      "area": "Tax Planning / Gold & Commodities / Global Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:50:52.560170+00:00",
-      "title": "IHSG Turun ke Level 5.179, Investor Cermati Kebijakan Suku Bunga - TVRI News",
-      "source": "GN Bank Indonesia",
-      "area": "Indonesia Regulator / Macro",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:50:58.373188+00:00",
-      "title": "DJP: Realisasi penerimaan pajak Regional Papua Barat tumbuh 9,69 persen pada November - ANTARA News Papua Tengah",
-      "source": "GN DJP/Pajak",
-      "area": "Tax Planning / Indonesia Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:04.041946+00:00",
-      "title": "UU PFII Atur Warisan di Family Office Bebas Pajak, Ini Syaratnya - DDTCNews",
-      "source": "GN Family Office ID",
-      "area": "Family Office / Tax Planning / Estate & Trust",
-      "priority": "High",
-      "alert_type": "TAX UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:09.901544+00:00",
-      "title": "Jutaan WP Masih Bayar Pajak Tarif Rendah, DJP Berharap Mereka Naik Kelas - Ikatan Konsultan Pajak Indonesia",
-      "source": "GN DJP/Pajak",
-      "area": "Tax Planning / Indonesia Regulator",
-      "priority": "High",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:15.742240+00:00",
-      "title": "SEC Proposes Definition of \"Family Office\" to Exclude \"Family Office\" from the Definition of \"Investment Adviser\" - Legal 500",
-      "source": "GN Family Office",
-      "area": "Family Office / Global Regulator",
-      "priority": "Medium",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:21.259384+00:00",
-      "title": "Regulator censures Morgan Stanley Wealth Management - Westfair Communications",
-      "source": "GN Wealth Mgmt",
-      "area": "Wealth Management / Big Institution",
-      "priority": "Medium",
-      "alert_type": "PORTFOLIO INSIGHT"
-    },
-    {
-      "ts": "2026-12-22T22:51:26.852590+00:00",
-      "title": "Retiree loses over $25m in elaborate cryptocurrency scam uncovered by bank - The Standard (HK)",
-      "source": "GN Security",
-      "area": "Security Risk",
-      "priority": "Medium",
-      "alert_type": "MARKET INTELLIGENCE"
-    },
-    {
-      "ts": "2026-12-22T22:51:32.549325+00:00",
-      "title": "OJK Terbitkan POJK Nomor 25 Tahun 2026, Integrasikan Ketentuan Akuntansi Pasar Modal - Lenteraesai.id",
-      "source": "GN OJK",
-      "area": "Indonesia Regulator",
-      "priority": "Medium",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:38.253488+00:00",
-      "title": "OJK Terbitkan Aturan Baru Akuntansi Pasar Modal hingga Keberatan Sanksi, Ini Penjelasannya - Data Indonesia.id",
-      "source": "GN OJK",
-      "area": "Indonesia Regulator",
-      "priority": "Medium",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
-      "ts": "2026-12-22T22:51:43.741218+00:00",
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "source": "SEC (press)",
-      "area": "Global Regulator",
-      "priority": "Medium",
-      "alert_type": "REGULATORY UPDATE"
-    },
-    {
       "ts": "2026-12-23T05:23:21.258974+00:00",
       "title": "WP Mau Hapus Sanksi Pajak? DJP Minta Perhatikan 3 Ketentuan Baru Ini - DDTCNews",
       "source": "GN DJP/Pajak",
@@ -959,31 +863,104 @@
       "area": "Indonesia Regulator",
       "priority": "Medium",
       "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:17.711409+00:00",
+      "title": "OJK Tetapkan 8 Aksi Reformasi Pasar Modal Indonesia - Peradaban.id",
+      "source": "GN OJK",
+      "area": "Indonesia Regulator",
+      "priority": "High",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:23.470276+00:00",
+      "title": "WP Perlu Tahu, DJP Beberkan 3 Poin Perubahan Ketentuan PSA - DDTCNews",
+      "source": "GN DJP/Pajak",
+      "area": "Indonesia Regulator",
+      "priority": "High",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:29.012398+00:00",
+      "title": "Tak Sembarangan, DJP Pastikan Penyanderaan Bukan untuk WP Patuh - DDTCNews",
+      "source": "GN DJP/Pajak",
+      "area": "Indonesia Regulator",
+      "priority": "High",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:34.730982+00:00",
+      "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint",
+      "source": "GN Big Managers",
+      "area": "Gold & Commodities / Big Institution",
+      "priority": "Medium",
+      "alert_type": "PORTFOLIO INSIGHT"
+    },
+    {
+      "ts": "2026-12-26T05:10:39.876744+00:00",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "SEC (press)",
+      "area": "Global Regulator",
+      "priority": "Medium",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:44.877208+00:00",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "source": "SEC (press)",
+      "area": "Global Regulator",
+      "priority": "Medium",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:49.868430+00:00",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "source": "SEC (press)",
+      "area": "Global Regulator",
+      "priority": "Medium",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:10:55.928837+00:00",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "source": "CNBC Finance",
+      "area": "Global Regulator / Macro",
+      "priority": "Medium",
+      "alert_type": "REGULATORY UPDATE"
+    },
+    {
+      "ts": "2026-12-26T05:11:01.137788+00:00",
+      "title": "Who's Moving Where In Wealth Management? – Aventura Private Wealth, IFG - Family Wealth Report",
+      "source": "GN Wealth Mgmt",
+      "area": "Family Office / Wealth Management",
+      "priority": "Medium",
+      "alert_type": "FAMILY OFFICE INSIGHT"
+    },
+    {
+      "ts": "2026-12-26T05:11:06.538260+00:00",
+      "title": "Companies Under Li Lin’s Family Office Reportedly Begin Layoffs, With Some Teams Cutting Up to 50% - TradingView",
+      "source": "GN Family Office",
+      "area": "Family Office",
+      "priority": "Medium",
+      "alert_type": "FAMILY OFFICE INSIGHT"
+    },
+    {
+      "ts": "2026-12-26T05:11:11.758823+00:00",
+      "title": "SBI Will Let Its JPYSC Yen Stablecoin Move on Ethereum From January 6 - Startup Fortune",
+      "source": "GN Crypto Reg",
+      "area": "Crypto & Digital",
+      "priority": "Medium",
+      "alert_type": "CRYPTO / RWA"
+    },
+    {
+      "ts": "2026-12-26T05:11:17.130403+00:00",
+      "title": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027 - Bitcoin News",
+      "source": "GN Crypto Reg",
+      "area": "Crypto & Digital",
+      "priority": "Medium",
+      "alert_type": "CRYPTO / RWA"
     }
   ],
-  "news::https://news.google.com/rss/articles/CBMingFBVV95cUxPWjRpbHZGSG41RXduaGx5a1BReEFTNGlLVlZSV3JXbGZxb0xjWElJTW0tLWY5NXR6aERIWFQ5dzctSlFjVTd4UEltb2g4UTE0T1ptYWF0YjRSbVpSQkVsRHlOaVhFbGdhd2d4VmRzVnF1aE9vN0pIeDNNMnNLelVTSndoUWhqazh0LTlXNFBHbE1zVnZrWGMwMU1hZ2dmd9IBlwFBVV95cUxOeXBSYkJKbWtYbnJ0Zm1zMFlrWG01cTB6VGVsNUR2YWo5QnVNWFN5b1dXRHBIUDU5Y0ZOTW1GN0I4YkN0X2s0Z3F1b3JLNHlTc3FuVHp0M0tUUmVRdk1PdEFaWW53a2NrVFdSYVQ5aFlZbkpPMThiOWpVeWVmOWVHU0d4Ukh6TU9TRW9wcW9OYlNfbTctSnBv?oc=5": "2026-12-19T04:30:12.244007+00:00",
-  "news::https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXM0NmZNMXJsTFVQM1Y5dlJ1dDgxcktQcXlqU0FMYTM2RlhMbW5wbGxEMm45QnN2NThaamhwVEl1TlV1TXRtZlY2TXJ3SmNTeUhtRzFRTkhOUGJzT1hfTk9iYW5PUU00YV9qb0w5aGRmZ1JRM1lPYnVNOHg4NGRzOEZ6Tml1Wkk3SUxLeXBjVnpSZG5QaS1MTHNrTU1Jc0RnM0xzTkFmdmZOamvSAbABQVVfeXFMT3gtd2V2RlI0UmQ2NnIxd3k4T0JQSGUxdklUS0U1bl9rMTFabVBiZGxYNGdEbFdxT1V6ci1Tc1NTZmhDVVJ3N1dwVnpydHZrX2poTGthWlFRTmFCTUlQVldCWFg0dnMxOTdtZjFLSnowVnFwYl9MaVQ0bUJDa1djTXdNNTVUVlRFTTN2ZkNLV2hfQlFuNHczeWhsYUtiV1Z4cU1XOGpDdU9hb1g2bThtQmY?oc=5": "2026-12-19T04:30:12.244020+00:00",
-  "news::https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFprWXl6eFlVTkIzd2NHZFptX1hwTXlsVHFfYmNVUUhScFV1bGNtdjRMREJiQmtTdXVCOC1SWUJvM0Y1TU1fa3dBRmdTR0xoSUhGbVhjTW1qb2tkMnlaUkgxZXBqV2hvc1htX3Q0YWYwaGFhNlpFbUZnUnlWci1neW9IWTZ3YnVHSlJQVW5XVlBLRUxQdUtMS3ZWSHViZ1U2MEtRNzFvTWNubC1FQ3I4VW1CMmJiOXNxR0pveEJOTGdkaFU?oc=5": "2026-12-19T04:30:12.244023+00:00",
-  "news::https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkZTNkNiMXhqOG4tZnBHRWlyWXd0dFZ1Mmc0X3hkLThrMzluZmlPOUpFOVA5T1lXZ2J6dkRxZTVUT1FDR0dsNzByLVRmUnNyd1ZTUDRIbF9qWWlwczFfWHl4TUxYSnNwN3BZUnFCNWVUZlZXdjdIdkpjUnhuNGNzZ2xGcURDRF9ZVWhBYVBEOXdBbWZDRjVTR1VTa2lmOWNqR1BsOXlqNU9wbHhYcDhCVEN2VmRjZE1zTlh3bXNFZEE2MndSOHBHRHgta191NzdwY2ZlTQ?oc=5": "2026-12-19T04:30:12.244024+00:00",
-  "news::https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnFKbUREVnYxS3dLckctdjc5LVNCVTQ3RDZyZUc2S0ZhTEpCeWJPM0xYcDVsNkxxbldmNzlNUVdJTjR0cW5Qa0daem5fdTdJbWdFR3lwUHRZLXRBcGlTWlF4V0NabFViRGtvNHM5UG12WWRCbmduTUM5akR5VmF1alZwQ2hSUG5URWVYR1VhYjJsUy1aQkxHc0FRcUhDNGc0MTllbHotS0JwZ1E4ZldPLVlPQmROZw?oc=5": "2026-12-19T04:30:12.244026+00:00",
-  "news::https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLXA5eVgxYUpMN0E5Z2p0Mmx0YmpmUndybWg4cWw3N1R6WHBXN2ZVal9nS0NEOGgxQUttMGFvUG5DeHUxc0dlYzA1MmJ0dzM1blBHQmZqbnZ4cGtKaHdEX25tWW5KcG4wb2NyeU81dDZzV3FJd2l4OEdFdjBZcUNZMTJrNFljcVNFSlc1VFlleEJ3M0hpY3ljZHlzd1RGeHN2LWhXT0djQ09malM3MXd2N2lLaEZzcVV6RHlWQ2ljZy1VUTQ1VzNhUzRhcWtCVmN2MFFVblk2Tk82cmQwTW9pUm9HbDRRYnM?oc=5": "2026-12-19T04:30:12.244027+00:00",
-  "news::https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5": "2026-12-19T04:30:12.244029+00:00",
-  "news::https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5": "2026-12-19T04:30:12.244034+00:00",
-  "news::https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0NjM2RmYVZlUk9SLVl0QlppS0dKNXBzQ2lDYzhhQnYyUlZ0RldSdnY2QVZKTXEzWGVCTmxMc20wMUlUa010RldlckZoSFZxc010NFVzTGpONGJUMFFMS01SZ1VVR1dJck9Obll1aXpVWDJLbldpVjRoSXZxNnFFUmllOVNMcmp5UEJCdXlXaWtWb2lGOWZBOVg1aEk3MGJPMExxbHBrd3pqZDZJVFhlX2tvRVZoWHlISTZhMlY0YzAwY0RRRzB0cWFCYkZ2UnA5cEtHcDhhbw?oc=5": "2026-12-19T04:30:12.244036+00:00",
-  "news::https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbko0eFdlUEpXVHRDbzFPOVBSTTBNdTlLdFREUl9zWDNjOVQ3YW55R25BWDJPVUJ0dWJtU1pDcm9OZ0U3Z2t5T1UwZll3aTE3YVV0WEVudnZHZEtsU0ZCbmItdVJsYU1pNnVwb2paQTF1VUJYRllud0NTTDkzYTlaOFZQZXdjUnVQa0J2MHRZNFFDOE40RG5TdzRXQWNWMFAtUVhLVlVPQkxnX0N3QW82NVhfUGNHQ2VrTTJNa3BzejdrdU9sUzJ6UQ?oc=5": "2026-12-19T04:30:12.244038+00:00",
-  "news::https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html": "2026-12-19T04:30:19.245009+00:00",
-  "news::https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGNmS0NZbnN4UGl2ZWQ2ZUxMV180NE04Y09BSTB2eGhmeGpqNDc2M0wzRHVBb0tsNnhyeFdNb1MwVDlFcFh3Q0NscHJfZUNwX3piNlFTMG1selAxbzF0TjF4RmhaR2xEanpNY3JXc2FMTFc3Y29PS0xmZGtya1pXRjA4SWY1djFyRVRWd1pqeENRdXc3Tk0zOXZXNGtJY2s?oc=5": "2026-12-19T04:30:24.913828+00:00",
-  "news::https://news.google.com/rss/articles/CBMitAFBVV95cUxORDlhUzBoa0NLaUFwaldiOTVEWHpqVFp5S2FOTUJKMFZlQkxubV9mMkFxUVg4ZHZIMFNfOWdJbDJNQmFQTUdQcEhwWDgtZ3A2aDNNaGY3ZGhxOUd5a2xWYlF4Qm1lMGxfRFhhQ3NFSFVGYV9sU0RQUThIU2xmalViQWFUMHc3Y0NEZy1DQXVBUU0wX1U3Q0Nka0RMdkRwVHVja1NSOVI2OF9BZGpRbGRPaXJ5T3k?oc=5": "2026-12-19T04:30:30.647842+00:00",
-  "news::https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": "2026-12-19T04:30:36.154113+00:00",
-  "news::https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHJWMWNrdVZXMEJWTnktbENhVnQwalExQ0R6Sm1kZWUwcXBZdWYxYUJOUWpXVUk2VnFrMzB0UXl5NHRFamlHTkR6amkzSng2alFhNnFiOTdmZl9rc3JSYktiMDFhN285ZEFBQnhVTUNUajB1aW9mQlZCSUl6bTQ2cDN5Y29XZ2pkUXZrV2I2RjA3NUxmZkRkdWpTZw?oc=5": "2026-12-19T04:30:41.968759+00:00",
-  "news::https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkZvX2ZLeWpkVnZtTkZpYlFTdU9qVDZtUVBlVllqb19faTBLeDFGZVhMZmhUckNQXzlGY3h1bjN0dzZKcEUxNUg4S0IyM19sRW02LURpR0JySk1Ndk53WlZiM0VOdnRrTmxyNkN3Y2dWV1lNM1RDV29rU2ltaXBDZEpXbmtWOWdTcy1lR3FyUEFLZw?oc=5": "2026-12-19T04:30:47.564515+00:00",
-  "news::https://news.google.com/rss/articles/CBMiowFBVV95cUxPT0NuSUlXUTE4VmdpeXk2LUxkYUR3UHJEdmNXMmprV1M1WlREQm41S3Jrcm9TSHMzcjFtdkxNMHpCclR5QThKYnBIa0RuWEVnMk00Y0h5MzVsd2ZkTUJ4b2RlcTFtSmw1Sng3dEpvcEZ2QXlDUGJDb29Nd293Tll6UmNXdkxBSGlvMzkxQmR2dmM1cE5KQm03azNNZlRTZVpKXzVR?oc=5": "2026-12-19T04:30:53.444935+00:00",
-  "news::https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYldKVWM1OUZIM0U3VXVvRlk1YllHalVTUzV1T3h2RkRwM0RRQmhkNEQweWh4RTVJSk4wX1Fha2RlTXlVa0hSQloxVVFMZURSMWc?oc=5": "2026-12-19T04:30:59.189488+00:00",
-  "news::https://news.google.com/rss/articles/CBMijAFBVV95cUxNNklYaGdWZVY2LXE5enI4a3prTVZkWHFYMkk0amwwRTJEWWdYTHNmM1dUMUNZWDdGNlZkTUNuNXpnd2E0TVNRdWhFZWF3RXh0UDBIeU1ZbUQ2MlNMaVljdS0tUEZBVkZ0Qk9YUHFqOTFoRUhrT01XQ2wwVnlnam4yd2Z0RTUzZGZRMzNEMw?oc=5": "2026-12-19T04:31:04.924662+00:00",
-  "news::https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVVzUkNCdG1iNE5WMnNLVTB2S2FzZHM1UDJHQTRibmNVZ1VUSjE1czVDUGFtSXp1WDd2NWVrZmIxNkh5VDJoVXNFNnd0ZGxtUDhFdXQtcTRfOUFQSWkydEE5enBJTjd6T0xOOWNUUHVuaF9yZmpwQ3hTUjcwd3BJMEd6aWRLWUcwYWo0SDB0a3lnNzZEZnhMaU42RU9TTnR3dEFfaXFsRVo1azFLVTdDdHlqTU1reWlGbEdQODYyMHgtZ3Bw?oc=5": "2026-12-19T04:31:10.757115+00:00",
-  "news::https://news.google.com/rss/articles/CBMilwFBVV95cUxPZlRwYjNSOGlkWjZDd1hqT2wzdWFycUpuY19vZ1FSZHBOWDMydUhWYkdVSUt5YnRFc0trTDkzRWg3UkRtSWUyX1E0djBLWVd6MW9POC1TQ0laUkMxa3BEZ1pXeVpFdUVEQzBQLVI1Z2FGcGQ2Yjk0M3pEZnlRUnYza2N5T2Y1QnpzWWVTeUpTVFpzMm5IdzZR?oc=5": "2026-12-19T04:31:16.435039+00:00",
-  "crypto::bitcoin::2026-12-19": "2026-12-19T04:31:28.236511+00:00",
-  "crypto::ethereum::2026-12-19": "2026-12-19T04:31:28.236529+00:00",
   "news::https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2lEVWdRZnlmR3ZpYTVVQjZWcHhoWWhIT3JTTDdOTXh2S21JMVp1OGJ3QVNhNWU3Tm1BNk5JajVwSVpsbVZaSGtWU2tWeldhTnhDTUlVdjJZaTNvTXcyRkYtdHdYTHlJSmRnTjhReElNYU1jbV9tT0hiWW5qWlBNTnZKSC1YeHZUT2ppNHZUOWprVk1pWXlDS1pzdmdsa3dsdWQ3SUwyNUFlc1l4VjBPcjc4OV9yRm_SAb4BQVVfeXFMTjJTTVFYc09Kbkdlb1VwMHZwc1FsMEhJTmNwWUlicjFVQ3ZhNkZWNWNkU0JlaEpDWjdxb2FYY3B2MUZjNG1rdWw1RmlYamNpSXRFVG5xVTlSaVFJY1A5bnViTVphcjlxUUpFWlFBMlUxYzE3a2VJbnVaNEtHX3ExbWYyaXR5YVk0SktOU1JKdFhwLWducGV5a2xLTDBRYTRIQjNmbFhIcU9MdFRCdUo1aTRZS2lMWGs0NHlzckd6Zw?oc=5": "2026-12-19T11:41:14.824689+00:00",
   "news::https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUY1ZjJqQ2hqV2VNdmJjT1hZcXVJMlZrWmFJTzl5emtENWVsZkFXRzQxMTJqdG53TmQ2SS03eUQyeldDRGwyeno1VHJwNHp0b1AxMXhhTzlDYVA4ZzlVOGVmYTBoRUUzSFRGX3oyZVJBaE5pNGZfdXBUaXhoR1dNR1pvTTBGTnV5TWhLQTFOOFlRQlAzaTNXb1ZhdGxyQTEtUDc0Um1sTWNGeHdiVzR3?oc=5": "2026-12-19T11:41:14.824701+00:00",
   "news::https://news.google.com/rss/articles/CBMipgFBVV95cUxPcURrU1VmbFA2Ym01Ujc5bjZaNDF4SVdieTVnaHNyMjBxQW9vNzZ5Q1lib0cweGNPenl4LXBSUVVMSUV5bXFuVGhUVWxLUDZsM3lhclZKRktwSUc2aTVJLWZFTHQ1Zlg5dTlnZ29RSmdUT3JnLTlPamdLS1N1M3J0UTdVY001T29JUXQxYTJtZzJtYjg5eGFmUGNZT1VqVE9tajloajhn?oc=5": "2026-12-19T11:41:14.824704+00:00",
@@ -1650,5 +1627,29 @@
   "news::https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkRBOGtxbmZHODJnaFItVkVVeFdha2tpeWVPSW1LSzkydE14SV83c2I2am5NTkpVNGFNNzFJRVphUHh6SGtNdEwxOGlxTFRxZFBDYUQyQlRuWURnMzhiTXJwajVIMThsS0pMZ3ctZkNRbVNmb1VXaklpdTg4SzhHSmI1Mk8?oc=5": "2026-12-25T22:37:25.898278+00:00",
   "news::https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWdoRk02X0lITFhzRl9mRnk0b05lTFVBV09IcDgyQkRobE9mVThPc01TT3ZPSmp3UjBmUWZQSmVnY3FwcU5IeWtSX1ZMRG5CRDdSczlkYzFsUGtJN3ZveS03Tm8xZmdLWFNQQWZjR2lZeG1GaXFabVZyQXVrXzRCSDNkVQ?oc=5": "2026-12-25T22:37:31.701641+00:00",
   "news::https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XM1pid0dOYzhoM3ptY0VON0Q2MFJIWnZnT1paZGN3NXl2bnJUU1hXbWxIQ1dhRDRoUTZmWHBGMHBscTFSa21CX0R4dThoNVRjQWE3bjR3Tl9OS29USFlseV9ZN2o5QQ?oc=5": "2026-12-25T22:37:37.265008+00:00",
-  "news::https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUpQbkxqNEZFcWZJY1NoWE5ubzVob2hueVNJYmg4Y2RJUWVrOUc1MG9BaXJHQXpseGk2VHRkNWNEazJMTkphaGFZSEY4Nno5LUN0dlhVXzRQSnhiSmpXQ3VpSnEzcnR4TU9TRHdXeEF2RmZOUEs2a0tnSXluNXlfQVFkakNrTXFPLXUzVzl3?oc=5": "2026-12-25T22:37:43.014571+00:00"
+  "news::https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUpQbkxqNEZFcWZJY1NoWE5ubzVob2hueVNJYmg4Y2RJUWVrOUc1MG9BaXJHQXpseGk2VHRkNWNEazJMTkphaGFZSEY4Nno5LUN0dlhVXzRQSnhiSmpXQ3VpSnEzcnR4TU9TRHdXeEF2RmZOUEs2a0tnSXluNXlfQVFkakNrTXFPLXUzVzl3?oc=5": "2026-12-25T22:37:43.014571+00:00",
+  "news::https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGlPUGR0ZUxmVGN0bzlBUVVaTi1GTG9SVERzc3o0amw3ZVFObVdpYk0wZXNxbWRhZmVoWmdTSlFhRUY1U3NfODlKcy1uR0M5SlBtODJfSTEzb1RmQzdLOGRkNm5MakhXWXI0Vm9XUmMxdUhlVGVXbmlWb2NXRE5OOW5sQ3J0a2k4M3hocHNCTE5oam4wTE1lZW1yWFVXZEpLQk92T1BlQlJ0T1ExQTZfcWxubEJQTTBjSHZ1YVgxR1ZzU3lQ?oc=5": "2026-12-26T05:10:16.352101+00:00",
+  "news::https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTdPb2RpUlJHeGpGMk9aRWxINGQwUTItUmoxTm04QndCLXZpbDdnLWxDbmpwc3VfZlJ6aUdxS0NvSFFRWlpRbFZxZGIwZlpZbDU4bm1qSFFxaThJUXdHNUJ4ZkhUbW1zUnIzUThUenZVbG0taWx5RTd5UUg0NE1EVUdnblNycGw1aG9malJWOS1zSnh2QTBmcEZZTU9OYm1lNnVMRl9YQmZxQ1RZdnc1YUhDV2FsLWJPNkphRGVVMU51ZGpkQ3ZiVW1DVHQzbk8wNng4Z1lUWDFpbmtyV211N042MA?oc=5": "2026-12-26T05:10:16.352110+00:00",
+  "news::https://news.google.com/rss/articles/CBMiqwFBVV95cUxPam1PbXRBVVQ4cnpyYUlzZmhYdXMyVXRrTFdSZ3Q2SDZCQ25ZbHpXTkNaV2NidlFUQ3o2UmlJNkkzQ0wyZVYwX1ZKZ3o2RWhhNVdhUF9PS0M4OE0zckl1Z3dscVU5MkZVVm50bF9zMHRIVzlLUFpDdGJoSDNFNHJmQkg5WHByeDZMdmlZdHJQT0JRNUZBUUJHRHNvZ004bW15UkRVS3Z0WjIyR3c?oc=5": "2026-12-26T05:10:16.352113+00:00",
+  "news::https://news.google.com/rss/articles/CBMizwFBVV95cUxQem9mMFdWaWU5bHRyRFg0NzJmbHB0WUhlaHlYY09pUjItbWdyaVpzWnpTNWI1MjYySUxrY25TYWs3ejk4YzJsalQ2R05TMzM1T0tNNkVkTm12NmJkR1ZBOVJUdDk0NXdFREExYzFEdjdpRVpPMXBTaGZLdVpxeWEyMW9EUVZlSmtoQVpKOXlNN0dvd3haQ1ZYY1hxTFoxcTlvSFNlUTFCclJMenlDY05BWTV1eGJSNWtySUwzVGY1dUVUZzQxQlJ0cDZ6OGxZN3fSAdQBQVVfeXFMTWdFYV9tVVpRVzZxVjdBWnZiU0g0OGgyTW9ZWUtidUh2N0piN3d3X29zMVVrcHR1VmQ1VFNQY1NrSEYteWM3VkN5ODVlQlJaRmRzdG1JX2VKQ1dmR0JTV3FERmFUbWZfTHVzUHhqTmJ6NTdrT3E0Z0MzMXVrRk9TaHRWd3BkaEpwTDZKWlpfM3pFdWhtbl9DbmhRV2huWkxub0UxN0tqMlYzemhJVmZjdE5jWHdIU1FodXFXb3VfdHBadm1USnhYS2l5NlpPY0toMmZCT3M?oc=5": "2026-12-26T05:10:16.352114+00:00",
+  "news::https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGRtNF9fd2NyY01nNUJhT2pES2c3UlgwdlQwNE1taUtWdDduWjdmbzBnZEtRR0pjU3kzWHRjVWRQdm1JRU54NndmbWRVTjc0MlRBZ3lfZmdJMkxnTkRJWjRrVjRtdUprNXpqZFQzRkc2d19TNDVPc3A1NEl5WUFWWUpmTnZuYW8zdjJHVE1pZkxWVWNwQXJCUF9lUmo2clJBTjI0OHl1YW9tVXdETGc40gG0AUFVX3lxTE1PQTA4T2w4SEFDUWh5NmFEbWNOU1czVkJzQTkxRW9KSkIwelhzS19jUUh0UV9nNVQ0eklQQnk1YnZ3aWtOWWwwMHdycE9lRzhYRTRoQ2kwYzZyb3ctWk9GOU9YZVpPbmhqSlU2bTRLcGt6bFVDWS1kZ3RUX0Z6UThHWkwxUWIwaURCRmhaNFBmVmUzcW5GMVltU3JIVEFHVWVVZVR1b3o0LWlCTzhMSEtHa3ZOUg?oc=5": "2026-12-26T05:10:16.352116+00:00",
+  "news::https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html": "2026-12-26T05:10:16.352117+00:00",
+  "news::https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3p5R0xMc3RBRDU0ZWhOeE9ha1NEdi1WVzM1cDgyOEE1QU9MSGtWY1dYUEpza0JWQ2tnUkc0MHhxMTIycTRxa182YWVNbWJWMVVnUlBZbW1VQngwbk83S1YzMmYzaW5YakJVaFdrcFUtVWN4cnpsYzFQdkJBd3pvdmRoMnhHMzVkejdLeUNSVzJWaHU0MWJuTjNqbjV3LVpKWVZaLU5vN2FTWmJjcmVrX012NVRnS21CYjgweA?oc=5": "2026-12-26T05:10:16.352118+00:00",
+  "news::https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5": "2026-12-26T05:10:16.352123+00:00",
+  "news::https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHFpZFJrREx3VkVOV1BSVVktTy1wRk9OQXRuckxyMFNEYUQ5MWdNRDh3M0RLeUtDZE9SVHlWWk8yd3V0TVJ2bjJRRFYtNXZTVnJIUjBFQnI3MVNNelNlR2V5VFR1OC1LZE8xaHlwNUxpcmJxMmd2SkEzVzdHY1hrRGhnSW9IaHN2Ri1jeDVlcERkVjlPaTNmVERkdjhvM0N4?oc=5": "2026-12-26T05:10:16.352125+00:00",
+  "news::https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU2Y1UkpqWGRiZlNXdG1HWUREd0lKbE9OLU1hVGN3RnA2Sm1lckN3TENxczkyU3hncFBkc042TVpGZFdySXRUWFZPR2tQZGpOcFN0dklLaENyWGwxMGpuUE1XOTM4eDRvcnJTdXB0SFZLU2duMWRwUTJZcXA1NEdKaXV2TmF0OXo0cGM4MFhORTAxM2dyRmRCM2RJanhXMGRUSjNDVlcxLWEwMm1CRjdTLXRFN3NlcUdTSWtSY3FXd0g?oc=5": "2026-12-26T05:10:16.352126+00:00",
+  "news::https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXlsVFltRXdaNmt4bUsxOEJwMDBEQTM4SWkyUnBPRDhJQ0tyc2JiU0NfT0FMNG5Ma244clZURF93ZXhLQ2NKa01YWVR1TEFDZUlWZUhvWUs2LVRzYjdjNFh5ZktJaWI3bl92S2dhWHZZbHFINDJEWHdHeUpvaHV6Z3IyZndTcTYzRndDV0VGUktvWlFSMVRVZEFmWjJnZEg0TnZJ?oc=5": "2026-12-26T05:10:16.352127+00:00",
+  "news::https://news.google.com/rss/articles/CBMiywFBVV95cUxQcmd3dFV6cm5DSFpQRXVLa0pCT2JpamNzUHBQSHFMbUREbzBXbmFqYVRVMVpQaER2UldhQnlsSElKcFZXZTFwbUVGU09TUTZXSU02bFhpUU1SQ05nc1dSR1FRT05YekhVUWZ0am9BaWl1V281YXhBV3p6TDhaWGVqZzFrdGQtMXZDS2llX0lHSVRGMjB4M2FZSGJtNC1NQnZsRUhjSndUODJ5dHYwSU5Fc1Y4RllGZjQxejVVZXlvZkdNUmFKOU01VXd2bw?oc=5": "2026-12-26T05:10:16.352129+00:00",
+  "news::https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sOGdjT013aC01clpFYmlyR1p1NVRsa2JwRkUtWXpNWjJJTTF0MGdKZk1KTXB5RXhVV1V5OUpQZlQ3RlhNM1hYd0JrM3FGYTZEdVJVS3BGV081Rks2MXE5VHU4NVNKVXc?oc=5": "2026-12-26T05:10:17.711391+00:00",
+  "news::https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTG9XWUNUeXZmYU8teGh1WXBQQmJfRmktWXo3dHlseElTQjhHM01JNzFMc3pSR3U5Rmg2NGZIclp0anU3OFd6Yk1YM2tsRGQ2SWlIYnF3bXVDV1p4UDI5NHhsd1k1ZVI5MlpMMFpnT3pBSXM5NHRENWRqSzFyWFhQcWMtelVWc0xxMkVCTWxac3VlaW1hZGNHWHFJTk9KaHQtYTlsd003STM?oc=5": "2026-12-26T05:10:23.470258+00:00",
+  "news::https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzhaakZuSzNRaUFaXzA3Wk1kUHJYaWN1dXVFRWliY0o3OG1mSzFkZ0ZQLTdybFVjeEttYjZKamM3U1BDU3ZsbmZ4UDlmTUNGaHpXY05pV0REWkhEeXpuR0piLUtVWm1ZZmxHQWlpMVEzblRoQWVOWE1wSDdOemRSdFRIdFIxaW8yVUFtandCS0xzaXRyeVl6ald2ZU5JeFVQcm1GRlhHV2ZfRjN4dFpn?oc=5": "2026-12-26T05:10:29.012381+00:00",
+  "news::https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5": "2026-12-26T05:10:34.730964+00:00",
+  "news::https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings": "2026-12-26T05:10:39.876727+00:00",
+  "news::https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": "2026-12-26T05:10:44.877189+00:00",
+  "news::https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers": "2026-12-26T05:10:49.868412+00:00",
+  "news::https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html": "2026-12-26T05:10:55.928818+00:00",
+  "news::https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnFLR0VQbDhRZ2t5ME9FUlA3ZEJQWjloOWdQMXM1cGh0VFlMUnN2cnRMRkt0X3BCZ2tlenIzbW5GNGVaY2ktLVFSV2hITkIxUFRUSVN4UGVrNklDQjdJVVRaVWtfaVdZa1pIM2MtZDhCQnJ1WWREOG43c1k3QmRZQ1BIT3VkQU5iVzVJNjE5elFMUkl5MDFqWnY4Xzd3cWF0UFdrOXFmdW14TGNEM3lVRHVwWWc1eU0?oc=5": "2026-12-26T05:11:01.137771+00:00",
+  "news::https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTTJEZU9XWm9FV3BDeXp4ZUZ4dkV3SFFPb2RocGFWTGVHclp0NlV0V0VVSnhCaGNrRnF1U0lRc0J2blVQRVNvNWp5aEdTd2xlbXF4ejJiTjQ3RXlobDBkcVJDcEdJNlkyZmJkbEZ3VmlUUHBoRlNFY0VmWm5jaDJ4TmRLX1NNVTVmY1prNnQ0bVNIRXVqRnhCTkFfSlZmTTRZd0pUUmpKT3ZRN0tPd0RwUnBhQTdoQTBRZTU1azJqMjlSMVNVOXFiRzV0QmVwVVB0TTZaVzZIMjRUeFBwYVpiYm9sTFBpSHhLQ0ZuSVVabDY?oc=5": "2026-12-26T05:11:06.538243+00:00",
+  "news::https://news.google.com/rss/articles/CBMingFBVV95cUxNc0RmMDZ0Skx4aXFtb1lPT3R2SVdKQUlIY1k4UHlibGpHYWh0Y29NWTBjUWVnX2M0SFpaRmRNZkY5QjlDMkFvb3VHY2ZtZVVXWVlSV0lIUkYycm4wWWItbFlYTjNPTk5IOEYxejFSRFhuYkhidDZKNzY3N1dXVkFhYlNvMzVuUkg4NkpNNEJIdzZFQmt4d1VtUG5qeTd6QQ?oc=5": "2026-12-26T05:11:11.758807+00:00",
+  "news::https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmt0eWJZa2F1ZXhPSDBxM1VNY2JBLXJESVkyMTFPZmRBNHRSbWxXY3gzMG41YzJVUEpFNG9mM1lGeWptTk90WnU3ZHpNLWlUM1hfdXhOOGJ2QlVQRWR2VjBjQzY4UW5CQ3d4ZENlVVJMTURlWXYtd2xISlNvYV9GV0ZSMkdhb0lwbjY4N25OZGFtQW9wS2tXUVRQQmtzQzQ?oc=5": "2026-12-26T05:11:17.130387+00:00"
 }
